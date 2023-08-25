@@ -55,6 +55,29 @@ Example of article
 
 ## 3. Builds calculator
 
+__Builds calculator__ is divided into two parts:
+
+**Build** page with following content:
+
+**Zapisz** button - saving set
+
+**Wybierz profesję** dropdown list - selecting proper profession
+
+**Level postaci** numeric field - character level
+
+**Wyczyść skille i staty po zmianie levela** option - check if you want to clear skills and statistics after level change
+
+**Skills** - skills that every profession have. Every skill contains **Level up** and **Level down** button.
+
+**Level up** - increases level of skill by 1
+
+**Level down** - decreases level of skill by 1
+
+**Statistics** section - every statistic, in order: **Health**, **Mana**, **Stamina**, **Strength**, **Dexternity**, **Power**, **Knowledge**, contains fields **+1**, **+10**, **-1**, **-10**.
+
+Basic level of **Health**, **Mana**, **Stamina** is 200.
+Basic level of **Strength**, **Dexternity**, **Power**, **Knowledge** is 10.
+
 3.1 Calculator
 
 3.2 Build list
