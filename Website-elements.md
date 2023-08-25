@@ -55,9 +55,11 @@ Example of article
 
 ## 3. Builds calculator
 
-__Builds calculator__ is divided into two parts:
+3.1 Calculator
 
-**Build** page with following content:
+### __Builds calculator__ is divided into two parts:
+
+#### **Build** page with following content:
 
 **Zapisz** button - saving set
 
@@ -79,7 +81,18 @@ Basic level of **Health**, **Mana**, **Stamina** is 200.
 
 Basic level of **Strength**, **Dexternity**, **Power**, **Knowledge** is 10.
 
-3.1 Calculator
+
+#### **Opis** page with following content:
+
+**Nazwa buildu** - name of build
+
+**Skrócony opis buildu** - shortened build description
+
+**Build prywatny (widzisz go tylko Ty)** - set build as private (accessible just for you)
+
+**Build pod PvP** - mark your build for PvP
+
+**Opis** - build description. Inserting text causes displaying result on change under **REZULTAT**
 
 3.2 Build list
 
