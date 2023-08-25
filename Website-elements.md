@@ -55,9 +55,9 @@ Example of article
 
 ## 3. Builds calculator
 
-3.1 Calculator
+### 3.1 Calculator
 
-### __Builds calculator__ is divided into two parts:
+#### __Builds calculator__ is divided into two parts:
 
 #### **Build** page with following content:
 
@@ -94,7 +94,27 @@ Basic level of **Strength**, **Dexternity**, **Power**, **Knowledge** is 10.
 
 **Opis** - build description. Inserting text causes displaying result on change under **REZULTAT**
 
-3.2 Build list
+### 3.2 Build list
+
+__Build list__ contains builds saved by players. Every build contains:
+
+**lp.** - number of build
+
+**Autor** - build author
+
+**Profesja** - profession build is made for
+
+**Poziom** - level of character
+
+**Polubień** - likes counter for this build
+
+**Nazwa** - build name
+
+**Krótki opis** - shortened description
+
+**Pod PVP** - information if build is created to PvP purposes
+
+**Akcje** - **Eye** icon redirects to build details
 
 ## 4. Items list
 
