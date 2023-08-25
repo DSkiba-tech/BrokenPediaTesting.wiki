@@ -2,7 +2,11 @@
 
 1.1 Login form
 
+Login form contains fields **Email**, **Hasło** and **Zaloguj** button.
+
 1.2 Registration form
+
+Registration form contains fields **Email**, **Hasło**, **Powtórz hasło**, **Nick** and **Zarejestruj** button.
 
 1.3 Password reminder
 
