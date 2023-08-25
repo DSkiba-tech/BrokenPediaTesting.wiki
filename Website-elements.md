@@ -76,6 +76,7 @@ __Builds calculator__ is divided into two parts:
 **Statistics** section - every statistic, in order: **Health**, **Mana**, **Stamina**, **Strength**, **Dexternity**, **Power**, **Knowledge**, contains fields **+1**, **+10**, **-1**, **-10**.
 
 Basic level of **Health**, **Mana**, **Stamina** is 200.
+
 Basic level of **Strength**, **Dexternity**, **Power**, **Knowledge** is 10.
 
 3.1 Calculator
