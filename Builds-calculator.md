@@ -1,4 +1,4 @@
-## 3.1 Calculator
+## Calculator
 
 #### 3.1.1 **Build** page
 
