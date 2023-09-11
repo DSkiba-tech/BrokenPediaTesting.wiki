@@ -1,5 +1,3 @@
-## 1. Login
-
 Access to these elements is able by clicking on **Zaloguj** button.
 
 ![ZalogujRedirection](https://github.com/DSkiba-tech/BrokenPediaTesting/assets/62838716/be1d0a3f-cc73-47e6-81fa-9118f6cebb86)
