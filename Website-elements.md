@@ -57,9 +57,7 @@ Example of article
 
 ### 3.1 Calculator
 
-#### __Builds calculator__ is divided into two parts:
-
-#### **Build** page with following content:
+#### **Build** page
 
 **Zapisz** button - saving set
 
@@ -81,8 +79,7 @@ Basic level of **Health**, **Mana**, **Stamina** is 200.
 
 Basic level of **Strength**, **Dexternity**, **Power**, **Knowledge** is 10.
 
-
-#### **Opis** page with following content:
+#### **Opis** page
 
 **Nazwa buildu** - name of build
 
