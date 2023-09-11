@@ -2,19 +2,19 @@ Access to these elements is able by clicking on **Zaloguj** button.
 
 ![ZalogujRedirection](https://github.com/DSkiba-tech/BrokenPediaTesting/assets/62838716/be1d0a3f-cc73-47e6-81fa-9118f6cebb86)
 
-1.1 Login form
+### 1.1 Login form
 
 Login form contains fields **Email**, **Hasło** and **Zaloguj** button.
 
 ![ZalogujRedirection](https://github.com/DSkiba-tech/BrokenPediaTesting/assets/62838716/aabfa9c8-8c47-411f-9bcb-7a8b5416686f)
 
-1.2 Registration form
+### 1.2 Registration form
 
 Registration form contains fields **Email**, **Hasło**, **Powtórz hasło**, **Nick** and **Zarejestruj** button.
 
 ![RejestracjaForm](https://github.com/DSkiba-tech/BrokenPediaTesting/assets/62838716/88e9c5b3-d1ef-4f79-a282-375cc05525bb)
 
-1.3 Password reminder
+### 1.3 Password reminder
 
 Password reminder is accessible by clicking on **Zapomniałeś hasła?** button placed under _Login form_
 
